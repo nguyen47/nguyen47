@@ -11,6 +11,6 @@ Enterprise AI architecture across RAG, voice agents, computer vision at the edge
 
 **SGD 1M** pipeline closed · **100+** proposals and tenders authored · **+15%** win rate · **15+** enterprise architectures across semiconductor, aviation, BFSI, healthcare, logistics and facility management
 
-I still write code. A Flutter forum client live on both app stores, a futures trading bot I run on my own account, and a home lab that exists mainly so I have somewhere to break things. That hands-on layer is not nostalgia — it is why my estimates hold up in delivery.
+I still write code. A Flutter forum client live on both app stores, a bid-writing framework that runs on Claude Code, a science channel produced with an AI-assisted pipeline, a futures trading bot I run on my own account, and a home lab that exists mainly so I have somewhere to break things. That hands-on layer is not nostalgia — it is why my estimates hold up in delivery.
 
 [Read the full resume]({{< ref "resume" >}}) · [See selected projects]({{< ref "projects" >}})

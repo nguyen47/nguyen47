@@ -1,7 +1,7 @@
 ---
 title: "Edge Facial Recognition & Video Analytics"
 date: 2026-01-15
-weight: 5
+weight: 6
 description: "Architecture for edge-based facial recognition scaling to 200+ cameras, plus video analytics and OCR POCs delivered across APAC clients."
 summary: "Architecture for edge-based facial recognition scaling to 200+ cameras, plus video analytics and OCR POCs delivered across APAC clients."
 tags: ["Computer Vision", "Edge Computing", "NVIDIA Jetson", "Architecture"]

@@ -1,7 +1,7 @@
 ---
 title: "Science & Technology Diplomacy Platform"
 date: 2026-02-01
-weight: 4
+weight: 5
 description: "A national platform for Vietnam's Ministry of Foreign Affairs, built entirely on open-source infrastructure — Keycloak, Supabase, n8n."
 summary: "A national platform for Vietnam's Ministry of Foreign Affairs, built entirely on open-source infrastructure — Keycloak, Supabase, n8n."
 tags: ["Government", "Open Source", "Platform", "Business Analysis"]

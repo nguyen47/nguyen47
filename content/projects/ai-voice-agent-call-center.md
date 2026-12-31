@@ -10,7 +10,7 @@ categories: ["Enterprise"]
 
 **Client** — logistics technology provider, South Africa<br>
 **Role** — Solution architect and pre-sales lead<br>
-**Status** — CEO-level proposal with live demo
+**Status** — CEO-level proposal with live demo · working POC
 
 ## The problem
 
@@ -31,6 +31,17 @@ Discovery narrowed it down to three things that actually mattered: response late
 | Handoff | Warm transfer with conversation summary | The caller does not start over |
 
 The design constraint that drove everything was a **sub-1.5 second voice-to-voice latency budget**, allocated explicitly across each hop. Anything slower reads as a bad line and callers start talking over the agent.
+
+## The POC
+
+The proposal is backed by a working, self-hosted build, not slides:
+
+- **One agent, three channels** — app call over WebRTC, a real phone number over SIP, and web chat, all through the same agent and the same audit trail
+- **Workflows as data** — name, routing description, tools and prompt live in a registry edited from the dashboard, so a new use case needs no deploy
+- **Two-step confirmation** before every write action
+- **Handoff console** — support staff claim, resolve and label escalated calls, and the labels become an exportable dataset
+
+It comes with an operating-cost model comparing on-premise, Azure and AWS from a single sizing sheet, with a source and a date for every price.
 
 ## What I owned
 

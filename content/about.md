@@ -27,7 +27,7 @@ Most of my engagements start the same way: a client describes a symptom, not a p
 
 ## Outside work
 
-Card magic — sleight of hand, mostly close-up. Building and shipping side projects nobody asked for. A Proxmox home server running more services than it strictly needs.
+Card magic — sleight of hand, mostly close-up. Building and shipping side projects nobody asked for. A Vietnamese [science channel on YouTube]({{< ref "projects/science-video-channel" >}}). A Proxmox home server running more services than it strictly needs.
 
 ## Contact
 

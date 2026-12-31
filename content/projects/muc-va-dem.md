@@ -1,14 +1,14 @@
 ---
 title: "Muc & Dem — Automated Storytelling Video Pipeline"
 date: 2026-06-29
-weight: 12
-description: "A Vietnamese audiobook and storytelling YouTube channel with a programmatic video engine — sprite-based animation, TTS narration, Remotion rendering."
-summary: "A Vietnamese audiobook and storytelling YouTube channel with a programmatic video engine — sprite-based animation, TTS narration, Remotion rendering."
+weight: 14
+description: "A programmatic video engine for a Vietnamese storytelling channel — sprite-based animation, TTS narration, Remotion rendering."
+summary: "A programmatic video engine for a Vietnamese storytelling channel — sprite-based animation, TTS narration, Remotion rendering."
 tags: ["Remotion", "TTS", "Content Automation", "Side Project"]
 categories: ["Personal"]
 ---
 
-**Status** — Engine built and rendering · channel not launched<br>
+**Status** — Engine built and rendering · channel never launched<br>
 **Stack** — Remotion, ElevenLabs TTS, sprite-based animation engine
 
 ## The idea
@@ -30,3 +30,5 @@ Narration is TTS-generated, timed against the script, and drives sprite state tr
 Remotion solves the rendering bottleneck completely. But rendering was never the bottleneck — **writing was**. A channel like this is constrained by how fast you can produce good scripts, and no amount of pipeline automation moves that number. The engine was worth building; it just did not unlock what I expected it to.
 
 The same infrastructure is far better matched to data-driven content, where the input is a feed rather than a person's imagination. Roughly 80% of the codebase transfers directly to that use case.
+
+The channel I did launch, [Từ Vũ Trụ Đến Đáy Biển]({{< ref "projects/science-video-channel" >}}), started from that lesson: research and script first, rendering last.

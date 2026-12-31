@@ -1,14 +1,14 @@
 ---
 title: "TinGon — AI Vietnamese News Reader"
 date: 2026-04-05
-weight: 11
+weight: 16
 description: "RSS aggregation with AI-driven clustering and de-duplication for Vietnamese news. Flutter, Firebase, Gemini, pgvector."
 summary: "RSS aggregation with AI-driven clustering and de-duplication for Vietnamese news. Flutter, Firebase, Gemini, pgvector."
 tags: ["Flutter", "AI", "RAG", "Firebase", "Side Project"]
 categories: ["Personal"]
 ---
 
-**Status** — In development · not yet released<br>
+**Status** — Paused · prototype, not released<br>
 **Stack** — Flutter, Firebase, Gemini, pgvector
 
 ## The problem

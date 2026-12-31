@@ -1,7 +1,7 @@
 ---
 title: "Warehouse Optimisation Platform"
 date: 2026-06-15
-weight: 2
+weight: 3
 description: "A four-module optimisation platform for a global electronics manufacturer — JIT sequencing, bin allocation, labour planning and trolley routing, with an interactive prototype used to close the strategy phase."
 summary: "A four-module optimisation platform for a global electronics manufacturer — JIT sequencing, bin allocation, labour planning and trolley routing, with an interactive prototype used to close the strategy phase."
 tags: ["Supply Chain", "Optimisation", "Digital Twin", "Product Strategy"]

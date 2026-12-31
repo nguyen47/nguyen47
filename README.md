@@ -21,7 +21,6 @@ git push origin main
 
 | Where | What | Action |
 |---|---|---|
-| `static/files/` | CV PDF | Drop `nguyen-hoang-cv.pdf` here — the resume page links to it and the link 404s until it exists |
 | `config/_default/hugo.toml` | `baseURL` | Set to your custom domain if you point one at the site |
 | `assets/img/avatar.jpg` | Headshot | Optional. Add the file, then uncomment `image` under `[params.author]` in `languages.en.toml` |
 
@@ -54,7 +53,7 @@ content/
   posts/            writing
 layouts/shortcodes/
   staticref.html    resolves static/ paths against baseURL
-static/files/       CV PDF and other downloads
+static/files/       downloads (currently empty)
 themes/blowfish/    theme, tracked as a git submodule
 ```
 

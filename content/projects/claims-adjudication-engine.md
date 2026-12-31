@@ -1,7 +1,7 @@
 ---
 title: "Claims Adjudication Rules Engine"
 date: 2026-05-10
-weight: 3
+weight: 4
 description: "A deterministic Python rules engine for Malaysian health insurance claims — built as a working POC to prove that the right answer was not an LLM."
 summary: "A deterministic Python rules engine for Malaysian health insurance claims — built as a working POC to prove that the right answer was not an LLM."
 tags: ["Healthcare", "Python", "Rules Engine", "POC"]

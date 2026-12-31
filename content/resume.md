@@ -9,7 +9,7 @@ showWordCount: false
 ---
 
 **Nguyen Hoang** — AI Solutions Architect & APAC Pre-Sales Consultant<br>
-Da Nang, Vietnam · [hoangtrankhoinguyen@gmail.com](mailto:hoangtrankhoinguyen@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguyen-hoang/) · [Download PDF]({{< staticref "files/nguyen-hoang-cv.pdf" >}})
+Da Nang, Vietnam · [hoangtrankhoinguyen@gmail.com](mailto:hoangtrankhoinguyen@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguyen-hoang/)
 
 ---
 
@@ -36,7 +36,7 @@ AI Solutions Architect and Pre-Sales Consultant specialising in APAC enterprise 
 RFP/RFQ/SOW analysis · technical proposal authoring · WBS-based costing and effort modelling · pricing strategy (fixed-price vs T&M, buffer and margin design, tiered POC packaging) · client discovery workshops · requirement shaping · competitive intelligence · account-based research and GTM planning · pipeline analytics and win/loss forensics
 
 ### AI & Solution Architecture
-Generative AI and RAG (pgvector, ChromaDB, embeddings, agentic orchestration) · voice AI (STT–LLM–TTS pipelines, sub-1.5s voice-to-voice latency budgets) · computer vision (detection, tracking, OCR, edge inference) · digital twin and discrete-event simulation · cloud-native and event-driven architecture · edge and IoT (offline-first sync, OTA deployment)
+Generative AI and RAG (pgvector, ChromaDB, embeddings, agentic orchestration) · agentic workflow design (Claude Code commands and subagents, approval gates, deterministic checks) · voice AI (STT–LLM–TTS pipelines, sub-1.5s voice-to-voice latency budgets) · computer vision (detection, tracking, OCR, edge inference) · digital twin and discrete-event simulation · cloud-native and event-driven architecture · edge and IoT (offline-first sync, OTA deployment)
 
 ### Domain Depth
 Semiconductor manufacturing (AMHS, OHT, MES, SECS/GEM, OPC-UA) · travel and aviation (GDS, NDC, BSP settlement, PNR) · BFSI (digital banking, payments, AML/KYC) · healthcare (FHIR, Medplum, claims adjudication) · logistics and warehousing · facility management · enterprise eCommerce (MACH, headless)
@@ -50,7 +50,7 @@ ODC/GDC planning and governance · APAC market research and account targeting ·
 
 | Category | Details |
 |---|---|
-| AI / GenAI | Claude API, Gemini, OpenAI, RAG (pgvector, ChromaDB, Vectra), embeddings, agentic orchestration, prompt engineering, AWS Bedrock |
+| AI / GenAI | Claude API, Claude Code, Gemini, OpenAI, RAG (pgvector, ChromaDB, Vectra), embeddings, agentic orchestration, prompt engineering, AWS Bedrock |
 | Voice AI | LiveKit, Deepgram, ElevenLabs, Twilio SIP/Voice, ASR tuning for Vietnamese and Singlish |
 | Computer Vision | YOLOv8, RT-DETR, PaddleOCR, DeepSORT/ByteTrack, ONNX Runtime, NVIDIA Jetson, Coral TPU |
 | Digital Twin / Simulation | Three.js, Unreal Engine + Pixel Streaming, discrete-event simulation (AnyLogic, SimPy) |
@@ -101,6 +101,7 @@ Full write-ups in [Projects]({{< ref "projects" >}}).
 |---|---|---|
 | AI voice agent call centre platform | Logistics tech | Solution architect, pre-sales lead |
 | Warehouse optimisation platform | Electronics manufacturing | Solution strategy, PRD, interactive prototype |
+| Automated QA for telesales calls | Insurance | Solution architect and hands-on builder |
 | Claims adjudication rules engine POC | Health insurance / TPA | Architect and hands-on builder |
 | Science & Technology Diplomacy Platform | Government (Vietnam MOFA) | Lead BA / solution owner |
 | Edge facial recognition & video analytics | Physical security | Solution architect, pitch lead |
@@ -136,3 +137,4 @@ Full write-ups in [Projects]({{< ref "projects" >}}).
 - 500+ reputation on Stack Overflow; contributor to Project Management Stack Exchange
 - Technical writer on Viblo Asia — 18K+ cumulative views
 - theNextVoz — a third-party VOZ forum client, built solo and published on the [App Store](https://apps.apple.com/app/thenextvoz-community/id6760617755) and [Google Play](https://play.google.com/store/apps/details?id=com.htknguyen.voz)
+- [Từ Vũ Trụ Đến Đáy Biển](https://www.youtube.com/channel/UCbvtYbeeF7ezYmjOi08alSg) — a Vietnamese science channel on YouTube, produced solo with an AI-assisted pipeline

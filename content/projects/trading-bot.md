@@ -1,7 +1,7 @@
 ---
 title: "Multi-Strategy Algorithmic Trading System"
 date: 2026-01-10
-weight: 13
+weight: 15
 description: "A Node.js futures trading bot built for my own use — multi-strategy ensemble with macro regime detection, backtesting and ML-based signal scoring."
 summary: "A Node.js futures trading bot built for my own use — multi-strategy ensemble with macro regime detection, backtesting and ML-based signal scoring."
 tags: ["Node.js", "Quantitative", "Machine Learning", "Side Project"]
